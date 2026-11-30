@@ -14,7 +14,7 @@ locals {
         dns_servers  = ["10.10.10.1/32"]
       }
       # renovate: datasource=docker depName=ghcr.io/siderolabs/kubelet
-      kubernetes_version = "1.37.1"
+      kubernetes_version = "1.37.3"
       kubernetes_extra_manifests = [
         "https://raw.githubusercontent.com/kubernetes-sigs/gateway-api/v1.7.0/config/crd/standard/gateway.networking.k8s.io_gatewayclasses.yaml",
         "https://raw.githubusercontent.com/kubernetes-sigs/gateway-api/v1.7.0/config/crd/standard/gateway.networking.k8s.io_gateways.yaml",
@@ -70,7 +70,7 @@ locals {
         dns_servers  = ["192.168.10.1/32"]
       }
       # renovate: datasource=docker depName=ghcr.io/siderolabs/kubelet
-      kubernetes_version = "1.37.1"
+      kubernetes_version = "1.37.3"
       kubernetes_extra_manifests = [
         "https://raw.githubusercontent.com/kubernetes-sigs/gateway-api/v1.7.0/config/crd/standard/gateway.networking.k8s.io_gatewayclasses.yaml",
         "https://raw.githubusercontent.com/kubernetes-sigs/gateway-api/v1.7.0/config/crd/standard/gateway.networking.k8s.io_gateways.yaml",

@@ -3,17 +3,18 @@ locals {
     dev = {
       talos = {
         # renovate: datasource=github-releases depName=siderolabs/talos
-        version = "1.14.6"
+        version = "1.14.7"
         # renovate: datasource=github-releases depName=siderolabs/talos
-        iso = "local:iso/talos_1.14.6.iso"
+        iso = "local:iso/talos_1.14.7.iso"
         # renovate: datasource=github-releases depName=siderolabs/talos
-        image        = "factory.talos.dev/metal-installer/9ed5fecdacb36b5c5427b87d409f1065cfb2df69b0f71c58b868d9d466d8dab3:v1.14.6"
+        image        = "factory.talos.dev/metal-installer/9ed5fecdacb36b5c5427b87d409f1065cfb2df69b0f71c58b868d9d466d8dab3:v1.14.7"
         vm_disk      = "/dev/nvme0n1"
         cluster_name = "dev"
         time_servers = ["10.10.10.1"]
         dns_servers  = ["10.10.10.1/32"]
       }
-      kubernetes_version = "1.37.1"
+      # renovate: datasource=docker depName=ghcr.io/siderolabs/kubelet
+      kubernetes_version = "1.37.3"
       kubernetes_extra_manifests = [
         "https://raw.githubusercontent.com/kubernetes-sigs/gateway-api/v1.7.0/config/crd/standard/gateway.networking.k8s.io_gatewayclasses.yaml",
         "https://raw.githubusercontent.com/kubernetes-sigs/gateway-api/v1.7.0/config/crd/standard/gateway.networking.k8s.io_gateways.yaml",
@@ -58,17 +59,18 @@ locals {
     prd = {
       talos = {
         # renovate: datasource=github-releases depName=siderolabs/talos
-        version = "1.14.6"
+        version = "1.14.7"
         # renovate: datasource=github-releases depName=siderolabs/talos
-        iso = "local:iso/talos_1.14.6.iso"
+        iso = "local:iso/talos_1.14.7.iso"
         # renovate: datasource=github-releases depName=siderolabs/talos
-        image        = "factory.talos.dev/metal-installer/9ed5fecdacb36b5c5427b87d409f1065cfb2df69b0f71c58b868d9d466d8dab3:v1.14.6"
+        image        = "factory.talos.dev/metal-installer/9ed5fecdacb36b5c5427b87d409f1065cfb2df69b0f71c58b868d9d466d8dab3:v1.14.7"
         vm_disk      = "/dev/nvme0n1"
         cluster_name = "prd"
         time_servers = ["192.168.10.1"]
         dns_servers  = ["192.168.10.1/32"]
       }
-      kubernetes_version = "1.37.1"
+      # renovate: datasource=docker depName=ghcr.io/siderolabs/kubelet
+      kubernetes_version = "1.37.3"
       kubernetes_extra_manifests = [
         "https://raw.githubusercontent.com/kubernetes-sigs/gateway-api/v1.7.0/config/crd/standard/gateway.networking.k8s.io_gatewayclasses.yaml",
         "https://raw.githubusercontent.com/kubernetes-sigs/gateway-api/v1.7.0/config/crd/standard/gateway.networking.k8s.io_gateways.yaml",

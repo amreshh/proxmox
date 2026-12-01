@@ -6,7 +6,7 @@ resources:
 images:
   - name: narwhal
     newName: ghcr.io/amreshh/narwhal
-    newTag: 0.1.21
+    newTag: 0.1.22
 
 patches:
   - target:

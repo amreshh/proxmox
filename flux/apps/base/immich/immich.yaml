@@ -74,10 +74,13 @@ spec:
             main:
               env:
                 HF_HUB_OFFLINE: "1"
+                MACHINE_LEARNING_MODEL_REVISION: v2
                 MACHINE_LEARNING_PRELOAD__CLIP__TEXTUAL: ViT-SO400M-16-SigLIP2-384__webli
                 MACHINE_LEARNING_PRELOAD__CLIP__VISUAL: ViT-SO400M-16-SigLIP2-384__webli
                 MACHINE_LEARNING_PRELOAD__FACIAL_RECOGNITION__DETECTION: antelopev2
                 MACHINE_LEARNING_PRELOAD__FACIAL_RECOGNITION__RECOGNITION: antelopev2
+                MACHINE_LEARNING_PRELOAD__OCR__DETECTION: PP-OCRv5_mobile
+                MACHINE_LEARNING_PRELOAD__OCR__RECOGNITION: PP-OCRv5_mobile
       persistence:
         cache:
           size: 20Gi
